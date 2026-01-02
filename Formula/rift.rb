@@ -38,7 +38,6 @@ class Rift < Formula
   def install
     # Install all binaries from the bin/ directory
     bin.install "bin/rift"
-    bin.install "bin/mb"
     bin.install "bin/rift-lint"
     bin.install "bin/rift-tui"
   end
@@ -47,15 +46,11 @@ class Rift < Formula
     <<~EOS
       Rift has been installed with the following binaries:
         - rift: Main HTTP proxy server (Mountebank-compatible)
-        - mb: Alias for rift (Mountebank compatibility)
         - rift-lint: Imposter configuration validator
         - rift-tui: Terminal UI for managing imposters
 
       To start the server:
         rift --port 2525
-
-      Or use the Mountebank-compatible alias:
-        mb --port 2525
 
       For more information, visit:
         https://github.com/EtaCassiopeia/rift

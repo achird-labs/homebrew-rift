@@ -20,7 +20,6 @@ brew install etacassiopeia/rift/rift
 The formula installs:
 
 - `rift` - Main HTTP proxy server (Mountebank-compatible)
-- `mb` - Alias for rift (Mountebank compatibility)
 - `rift-lint` - Imposter configuration validator
 - `rift-tui` - Terminal UI for managing imposters
 
@@ -29,9 +28,6 @@ The formula installs:
 ```bash
 # Start the server
 rift --port 2525
-
-# Or use the Mountebank-compatible alias
-mb --port 2525
 
 # Validate imposter configurations
 rift-lint ./imposters/
