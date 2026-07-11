@@ -8,27 +8,27 @@ class Rift < Formula
   desc "High-performance, Mountebank-compatible HTTP chaos engineering proxy"
   homepage "https://github.com/EtaCassiopeia/rift"
   license "Apache-2.0"
-  version "0.13.1"
+  version "0.13.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.1/rift-v0.13.1-aarch64-apple-darwin.tar.gz"
-      sha256 "badf90f01de45afd2c42e960b2f448e166fc999bfee73f813de3014bd30158b4"
+      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.2/rift-v0.13.2-aarch64-apple-darwin.tar.gz"
+      sha256 "6cdaffe592b59ef9ca85917a49abe2cf428b76e2f2f9576a3a44e0a4a511ed18"
     end
     on_intel do
-      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.1/rift-v0.13.1-x86_64-apple-darwin.tar.gz"
-      sha256 "8869b2006622dead3d26ee5ad5db722976c4b21b385d6c761d79a31922a5b5b9"
+      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.2/rift-v0.13.2-x86_64-apple-darwin.tar.gz"
+      sha256 "5d9d99b7ad2d5992801c0af38b9483e3023418ae33b8c1b034318ef2e63c9ee7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.1/rift-v0.13.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fe4b4c46cce3ef5c46c867ec58c18530513c9521165487969dd3c2d23ff6f07d"
+      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.2/rift-v0.13.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2e3b9f1dee743ba8aa458bfd0247a9000ed0f8e5916609f227c76e976cb445a9"
     end
     on_intel do
-      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.1/rift-v0.13.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "60bb9d21df11641e821e5aa45552db4944379f3e8308fec0fa4ef8e8f21fd8f9"
+      url "https://github.com/EtaCassiopeia/rift/releases/download/v0.13.2/rift-v0.13.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e449c99b95782db9cb68ce57bac02eea0513d0fb87a7e20213f49054b9fce190"
     end
   end
 
