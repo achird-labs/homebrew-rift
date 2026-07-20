@@ -1,18 +1,18 @@
 # Homebrew Tap for Rift
 
-This is the official Homebrew tap for [Rift](https://github.com/EtaCassiopeia/rift), a high-performance, Mountebank-compatible HTTP chaos engineering proxy.
+This is the official Homebrew tap for [Rift](https://github.com/achird-labs/rift), a high-performance, Mountebank-compatible HTTP chaos engineering proxy.
 
 ## Installation
 
 ```bash
-brew tap etacassiopeia/rift
+brew tap achird-labs/rift
 brew install rift
 ```
 
 Or install directly:
 
 ```bash
-brew install etacassiopeia/rift/rift
+brew install achird-labs/rift/rift
 ```
 
 ## Included Binaries
@@ -45,5 +45,5 @@ brew upgrade rift
 
 ## More Information
 
-- [Rift Repository](https://github.com/EtaCassiopeia/rift)
-- [Documentation](https://github.com/EtaCassiopeia/rift#readme)
+- [Rift Repository](https://github.com/achird-labs/rift)
+- [Documentation](https://github.com/achird-labs/rift#readme)
