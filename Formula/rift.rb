@@ -13,22 +13,22 @@ class Rift < Formula
   on_macos do
     on_arm do
       url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-aarch64-apple-darwin.tar.gz"
-      sha256 "dc8db8c0d77e969d8640cb34aa49164de683e976ff0baa458751a94785f2da5a"
+      sha256 "22d5a261f5920dfb30d605bea26d413586c2c879ee20c570df48f21928aad717"
     end
     on_intel do
       url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-x86_64-apple-darwin.tar.gz"
-      sha256 "cfe53028e569398c7e39e9a219f8c754ccac3bc63857ce6ec0d0d4400f26530d"
+      sha256 "e641e064d8d814d9073548274e2738da31827528940db9d6ba3dd98c117a3032"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "57d1b2e9b4039bed038e3ce5ffa073ed31bc124fdbb9bc70addf93ab4e58d01f"
+      sha256 "716b48fcee44ca2da3ec351365132948b95f8a759ab76053b7453a567c1a4650"
     end
     on_intel do
       url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "76e3920cc184a3afc431514df05b8567c8aa6b4fc365f088bb017388fe0e8583"
+      sha256 "ee08c773940f91625152c450cf15e49b69bed2e7e9f66984f61aeb33b8d28894"
     end
   end
 
