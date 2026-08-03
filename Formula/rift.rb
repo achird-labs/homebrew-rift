@@ -8,27 +8,27 @@ class Rift < Formula
   desc "High-performance, Mountebank-compatible HTTP chaos engineering proxy"
   homepage "https://github.com/achird-labs/rift"
   license "Apache-2.0"
-  version "0.16.0"
+  version "0.17.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/achird-labs/rift/releases/download/v0.16.0/rift-v0.16.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9686072b3077c9388ce92defe6b0d26dc6d896cd0b24a357088bc253563f9325"
+      url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-aarch64-apple-darwin.tar.gz"
+      sha256 "dc8db8c0d77e969d8640cb34aa49164de683e976ff0baa458751a94785f2da5a"
     end
     on_intel do
-      url "https://github.com/achird-labs/rift/releases/download/v0.16.0/rift-v0.16.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1b5633a94e8ddef7b43b3628ecc11684f4e7b1411070edccded3caeb28b0cc17"
+      url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-x86_64-apple-darwin.tar.gz"
+      sha256 "cfe53028e569398c7e39e9a219f8c754ccac3bc63857ce6ec0d0d4400f26530d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/achird-labs/rift/releases/download/v0.16.0/rift-v0.16.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0c3eaf111eb4e95fe77c687093867411f163984a7015eca19bda3381a18aef90"
+      url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "57d1b2e9b4039bed038e3ce5ffa073ed31bc124fdbb9bc70addf93ab4e58d01f"
     end
     on_intel do
-      url "https://github.com/achird-labs/rift/releases/download/v0.16.0/rift-v0.16.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "21fe0b2cb85ae0754d93a7d81fac1d408c17a8c82414a7ec697ee92ce36b955e"
+      url "https://github.com/achird-labs/rift/releases/download/v0.17.0/rift-v0.17.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "76e3920cc184a3afc431514df05b8567c8aa6b4fc365f088bb017388fe0e8583"
     end
   end
 
